@@ -9,3 +9,6 @@
 * put actual diagnostic output into roc_log.txt and zephyr_log.txt, especially version number.
 * remove the diagnostic output line for power toggle check that Nance put in when running zephyr -v
 * (currently 5 times/sec it sets or checks the voltage on the power toggle  pin - is this what we want?)
+
+See Strawsondesign as an example:
+https://github.com/StrawsonDesign
