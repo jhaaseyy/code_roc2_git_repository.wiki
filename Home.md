@@ -1,17 +1,17 @@
 # Strateole2 Todo list
 
 2018-07-24
-Steven - Need an obvious version tracking from zephyr.h and roc2.h to appear on GitHub
-put instructions for git commit etc on readme.md
-create archive of current status of Roc2.3
-create doxygen template for Jennifer to write software requirements into a *.c code file 
-(based on code_standards/matlab_example)
-minimize spurious output from doxygen
+* Steven - Need an obvious version tracking from zephyr.h and roc2.h to appear on GitHub
+* put instructions for git commit etc on readme.md
+* create archive of current status of Roc2.3
+* create doxygen template for Jennifer to write software requirements into a *.c code file 
+* (based on code_standards/matlab_example)
+* minimize spurious output from doxygen
 
 Jimmy - 
-Install software and create archive of current status of Roc2.1
-GPS serial numbers
-install altium on laptop and kaibab vmware 1pm Wed
+* Install software and create archive of current status of Roc2.1
+* GPS serial numbers
+* install altium on laptop and kaibab vmware 1pm Wed
 
 2018-07-20
 (not in order or priority, to be organized later)
