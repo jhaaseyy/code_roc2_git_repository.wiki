@@ -1,5 +1,33 @@
 # Strateole2 Todo list
 
+2018-07-25
+ Steven - 
+* RocInit and TC functions - add to ppt flowchart and get answers from Dave
+* practice commenting these first in GitHub branch
+* Need an obvious version tracking from zephyr.h and roc2.h to appear on GitHub
+* send a TC to replace the gps.conf file, including a save config to boot to provide a way to change the gps configuration without doing interprocess communication.
+* create archive of current status of Roc2.3
+* create doxygen template for Jennifer to write software requirements into a *.c code file 
+* * (based on code_standards/matlab_example)
+* * minimize spurious output from doxygen
+* Big Picture: Capability of writing our own software modifications
+* Software documentation
+* operations manual
+
+Jimmy -
+* Help with physical lab setup
+* connector diagram and answers from Dave
+* Install software and create archive of current status of Roc2.1
+* * GPS serial numbers
+* * install altium on laptop and kaibab vmware 1pm Wed
+* test ethernet connections on ROC2.3
+* CAD drawing of antenna installation on roof
+* Big Picture: Final Hardware Documentation
+* - cad/altium design diagrams in folders in Dropbox sufficient to build another unit
+* - hardware tracking document
+* - operations manual
+
+
 2018-07-24
 * Steven - Need an obvious version tracking from zephyr.h and roc2.h to appear on GitHub
 * put instructions for git commit etc on readme.md
