@@ -17,9 +17,10 @@
 Jimmy -
 * Help with physical lab setup
 * connector diagram and answers from Dave
+* compile the information from Dropbox and make this the first altium project.
 * Install software and create archive of current status of Roc2.1
 * * GPS serial numbers
-* * install altium on laptop and kaibab vmware 1pm Wed
+* * install altium on laptop and kaibab vmware 
 * test ethernet connections on ROC2.3
 * CAD drawing of antenna installation on roof
 * Big Picture: Final Hardware Documentation
