@@ -12,13 +12,16 @@ September 4 2018 - Jen to LMD, Paris, to re-integrate ROC2
 
 2018-07-25
  Steven - 
+* Check in ROC2.3 software - make sure it still works after getting it back from Dave (whole verification list)
+* write install procedure and load configuration procedure in Operations Manual (draft)
+* 0-5 on attached scan of flowchart from 2018-07-30
 * Maintain a list of features/bugs to be added to software
 * Modify GitHub readme to include the procedure for choosing the branch, provide instructions for how to do this here.
 * RocInit and TC functions - add to ppt flowchart and get answers from Dave
 * practice commenting these first in GitHub branch
 * Need an obvious version tracking from zephyr.h and roc2.h to appear on GitHub
 * send a TC to replace the gps.conf file, including a save config to boot to provide a way to change the gps configuration without doing interprocess communication.
-* create archive of current status of Roc2.3
+*
 * create doxygen template for Jennifer to write software requirements into a *.c code file 
 * * (based on code_standards/matlab_example)
 * * minimize spurious output from doxygen
