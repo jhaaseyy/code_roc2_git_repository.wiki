@@ -8,6 +8,7 @@ September 4 2018 - Jen to LMD, Paris, to re-integrate ROC2
 
 2018-07-25
  Steven - 
+* Maintain a list of features/bugs to be added to software
 * Modify GitHub readme to include the procedure for choosing the branch, provide instructions for how to do this here.
 * RocInit and TC functions - add to ppt flowchart and get answers from Dave
 * practice commenting these first in GitHub branch
