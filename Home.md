@@ -4,7 +4,11 @@ Big Picture
 September 4 2018 - Jen to LMD, Paris, to re-integrate ROC2
 * ROC2.2 starts up with saved reliable boot sequence
 * ROC2.3 as backup (because of requirements for Inter Process Communication)
-* Documented Operations manual and hardware description (cables!!, antennas!!) for LMD to integrate/run equipment.
+* Final Hardware Documentation
+* - cad/altium design diagrams in folders in Dropbox sufficient to build another unit
+* - hardware tracking document
+* - operations manual
+* - Documented Operations manual and hardware description (cables!!, antennas!!) for LMD to integrate/run equipment.
 
 2018-07-25
  Steven - 
@@ -23,18 +27,16 @@ September 4 2018 - Jen to LMD, Paris, to re-integrate ROC2
 * operations manual
 
 Jimmy -
+* Use Altium to look at some files in roc2_interface_rev03
 * Help with physical lab setup
 * connector diagram and answers from Dave
 * compile the information from Dropbox and make this the first altium project.
 * Install software and create archive of current status of Roc2.1
 * * GPS serial numbers
-* * install altium on laptop and kaibab vmware 
+* * install altium on kaibab vmware 
 * test ethernet connections on ROC2.3
 * CAD drawing of antenna installation on roof
-* Big Picture: Final Hardware Documentation
-* - cad/altium design diagrams in folders in Dropbox sufficient to build another unit
-* - hardware tracking document
-* - operations manual
+
 
 
 2018-07-24
