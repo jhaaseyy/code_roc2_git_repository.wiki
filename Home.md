@@ -1,5 +1,11 @@
 # Strateole2 Todo list
 
+Big Picture
+September 4 2018 - Jen to LMD, Paris, to re-integrate ROC2
+* ROC2.2 starts up with saved reliable boot sequence
+* ROC2.3 as backup (because of requirements for Inter Process Communication)
+* Documented Operations manual and hardware description (cables!!, antennas!!) for LMD to integrate/run equipment.
+
 2018-07-25
  Steven - 
 * Modify GitHub readme to include the procedure for choosing the branch, provide instructions for how to do this here.
