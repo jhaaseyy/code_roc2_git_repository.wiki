@@ -43,7 +43,6 @@ September 4 2018 - Jen to LMD, Paris, to re-integrate ROC2
 * operations manual
 
 Jimmy -
-* Use Altium to look at some files in roc2_interface_rev03
 * Help with physical lab setup
 * connector diagram and answers from Dave
 * compile the information from Dropbox and make this the first altium project.
