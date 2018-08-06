@@ -2,7 +2,7 @@
 
 Big Picture
 September 4 2018 - Jen to LMD, Paris, to re-integrate ROC2
-* ROC2.2 starts up with saved reliable boot sequence
+* ROC2.2, and ROC2.1 start up with saved reliable boot sequence
 * ROC2.3 as backup (because of requirements for Inter Process Communication)
 * Final Hardware Documentation
 * - cad/altium design diagrams in folders in Dropbox sufficient to build another unit
@@ -10,9 +10,22 @@ September 4 2018 - Jen to LMD, Paris, to re-integrate ROC2
 * - operations manual
 * - Documented Operations manual and hardware description (cables!!, antennas!!) for LMD to integrate/run equipment.
 
+2018-08-06
+* Get a cable that works (Jimmy, John)
+* Jimmy run ROC2.1 and see if cable fixes the communications problems
+* Run the whole verification list on ROC2.1
+* Verify for 2.1 that with default configuration, when we power up and power off it always starts with correct config.
+* Retest Low Power mode (still not possible for it to turn off and turn on?)
+* minimum requirement: if it goes to low power and doesn't come up, we need to be able to cycle power and have it come up working. 
+* (beware problems where the mode is set to low power and when it comes up, it is told to go into the same mode, and it gets stuck in low power)
+
 2018-07-25
  Steven - 
 * Check in ROC2.3 software - make sure it still works after getting it back from Dave (whole verification list)
+* TC command
+* Boot sequence
+* Data that doesn't get sent from standby mode.
+* documentation for procedure to verify the gps.conf, zephyr.conf, and roc.conf are updated and set to the desired ones.
 * write install procedure and load configuration procedure in Operations Manual (draft)
 * 0-5 on attached scan of flowchart from 2018-07-30
 * Maintain a list of features/bugs to be added to software
